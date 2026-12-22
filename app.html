@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <meta name="theme-color" content="#09090f" />
+    <meta
+      name="description"
+      content="بوابة شبكة متجاوبة للبث المباشر والمكتبة والأنمي"
+    />
+    <title>شبكتك</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded"
+      rel="stylesheet"
+    />
+    
+    
+    <script>
+      /* Keep the app skin last in <head> so it wins over styles injected later by taiming.js. Visual only. */
+      (function () {
+        var skin = document.getElementById("oscarAppSkin");
+        function last() { if (skin && skin.parentNode && skin !== document.head.lastElementChild) document.head.appendChild(skin); }
+        new MutationObserver(last).observe(document.head, { childList: true });
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="simple-loader" id="qan">
+      <div class="simple-loader-box">
+        <div class="simple-loader-ring"></div>
+        <span>جاري التحميل...</span>
+      </div>
+    </div>
+    <div class="xC" id="qo">
+      <div class="xL">
+        <div class="xbX">
+          <h3 id="qm">اختر الجودة</h3>
+          <button class="xcb" id="qaj"><span class="icon">close</span></button>
+        </div>
+        <div class="xbE" id="qx"></div>
+      </div>
+    </div>
+    <div class="xg" id="qab">
+      <div class="xV xcg">
+        <button class="xZ" data-close-simple-dialog>
+          <span class="icon">close</span>
+        </button>
+        <div class="xah"><span class="icon">sports_soccer</span></div>
+        <h3 id="qn">اختر طريقة المشاهدة</h3>
+        <p id="qK">اختر الطريقة المناسبة لتشغيل المباراة.</p>
+        <div class="xbR">
+          <button class="xaj" id="qad">
+            <span class="xY"><span class="icon">phone_android</span></span
+            ><span class="xB"
+              ><strong>مشاهدة عبر التطبيق</strong
+              ><small>يفتح رابط التطبيق إن كان متوفراً</small></span
+            ><span class="icon">chevron_left</span></button
+          ><button class="xaj browser" id="qL">
+            <span class="xY"><span class="icon">language</span></span
+            ><span class="xB"
+              ><strong>مشاهدة عبر المتصفح</strong
+              ><small>يفتح رابط البث في نافذة جديدة</small></span
+            ><span class="icon">chevron_left</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="app">
+      <input type="search" id="qw" class="xbS" hidden /><button
+        id="qaP"
+        hidden
+      ></button>
+      <main class="main">
+        <header class="xac xI xaX oscar-header">
+          
+          <button
+            class="oscar-header-button oscar-theme-toggle"
+            id="oscarThemeToggle"
+            type="button"
+            aria-label="تغيير المظهر"
+            title="تغيير المظهر"
+          >
+            <span class="icon">dark_mode</span>
+          </button>
+          <div class="xG xco">
+            <div class="xbj">
+              <span class="xch"></span><span class="icon">play_arrow</span>
+            </div>
+            <span id="qO">شبكتك</span>
+          </div>
+          <div class="oscar-header-actions">
+            <button class="oscar-header-button oa-header-search" id="oscarHeaderSearch" type="button" aria-label="بحث"><span class="icon">search</span></button>
+            <button
+              class="xU xbW oscar-header-button"
+              id="qA"
+              aria-label="تحديث"
+            >
+              <span class="icon">refresh</span>
+            </button>
+          </div>
+        </header>
+        <section id="qr">
+          <section id="qe" class="xA hidden"></section>
+          <div id="qi"></div>
+        </section>
+        <section id="qae" class="hidden">
+          <div class="xat">
+            <h2 class="xaa" id="qaB"></h2>
+            <button class="btn btn-secondary" id="qaE">
+              <span class="icon">arrow_forward</span> رجوع
+            </button>
+          </div>
+          <div class="xa7" id="qp"></div>
+          <div class="xcs">
+            <button class="btn btn-secondary" id="qq">المزيد</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <nav class="xf" id="qk">
+      <button class="xb active" data-bottom="home" id="qar">
+        <span class="icon">live_tv</span><span>البث والقنوات</span></button
+      ><button class="xb" data-bottom="search" id="qai">
+        <span class="icon">search</span><span>بحث</span></button
+      ><button class="xb" data-bottom="categories" id="qP">
+        <span class="icon">grid_view</span><span>الأقسام</span>
+      </button>
+    </nav>
+    <nav class="oscar-dock" id="oscarDock" aria-label="التنقل الرئيسي">
+      <button type="button" class="is-active" data-oscar-nav="series" data-oscar-feature="rest">
+        <span class="icon">theaters</span><span>المسلسلات</span>
+      </button>
+      <button type="button" data-oscar-nav="movies" data-oscar-feature="rest">
+        <span class="icon">movie</span><span>الأفلام</span>
+      </button>
+      <button type="button" data-oscar-nav="anime" data-oscar-feature="anime">
+        <span class="icon">animation</span><span>الأنمي</span>
+      </button>
+    </nav>
+    <div class="oscar-sheet" id="oscarMoreSheet" aria-hidden="true" hidden></div>
+    <div class="xy" id="qb">
+      <div class="xF">
+        <div class="xaw">
+          <span id="qY">ابحث عن فيلم أو مسلسل</span
+          ><button class="xay" id="qJ"><span class="icon">close</span></button>
+        </div>
+        <div class="xx">
+          <span class="icon">search</span
+          ><input
+            type="search"
+            id="ql"
+            placeholder="اكتب اسم العمل..."
+          /><button class="xT" id="qE">بحث</button>
+        </div>
+        <div class="xaG">اضغط Enter أو زر بحث لعرض النتائج</div>
+      </div>
+    </div>
+    <div class="xp" id="qh">
+      <div class="xi">
+        <div class="xaK">
+          <div class="xby">
+            <div class="xaW"><span class="icon">grid_view</span></div>
+            <div class="xak">
+              <h3 id="qG">الأقسام</h3>
+              <p>اختر القسم اللي تبغاه بسرعة</p>
+            </div>
+          </div>
+          <button class="xbw" id="qR"><span class="icon">close</span></button>
+        </div>
+        <div class="xX" id="qN"></div>
+      </div>
+    </div>
+    <div class="modal" id="qs">
+      <div class="xbv" id="qag"></div>
+      <div class="xa6">
+        <div class="xas">
+          <div class="xaS" id="qX"><img id="qaq" src="" alt="" /></div>
+          <div class="xcI">
+            <h1 class="xbl" id="qF">جاري التحميل...</h1>
+            <div class="xb9">
+              <div class="xbu xct">
+                <span class="icon">star</span><span id="qaO">N/A</span>
+              </div>
+              <div class="xbu">
+                <span class="icon">calendar_today</span
+                ><span id="dYear">----</span>
+              </div>
+              <div class="xbu">
+                <span class="icon">public</span><span id="qaJ">غير محدد</span>
+              </div>
+              <div class="xbu">
+                <span class="icon">category</span><span id="dType">عام</span>
+              </div>
+              <div class="xbu">
+                <span class="icon">high_quality</span
+                ><span id="qaI">غير محدد</span>
+              </div>
+            </div>
+            <p class="xbn" id="dPlot">جاري التحميل...</p>
+            <div class="xa" id="qu">
+              <button class="btn btn-primary" id="qd">
+                <span class="icon">play_arrow</span> مشاهدة الآن</button
+              ><button class="btn btn-download" id="qa">
+                <span class="icon">download_for_offline</span> تحميل الآن
+              </button>
+            </div>
+            <div class="xn" id="qD" style="display: none">
+              <h3>جميع الحلقات</h3>
+              <div class="ep-grid" id="qaz"></div>
+            </div>
+            <div class="xbG" id="qak" style="display: none">
+              <h3>فريق العمل</h3>
+              <div class="xcZ" id="qaT"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="xcl" id="qaM"></div>
+    <button type="button" id="tvBack" aria-label="رجوع" hidden><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+    
+    
+    
+    
+    
+  </body>
+</html>
